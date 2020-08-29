@@ -1,1 +1,1 @@
-Welcome to the CMSIS-DAP-Cat-programmer wiki!
+Welcome to the CMSIS DAP Cat Programmer wiki!
