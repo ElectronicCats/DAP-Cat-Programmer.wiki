@@ -64,9 +64,9 @@ To flash the target with a plain binary:
 
 `pyocd flash -t nrf52840 --base-address 0x1000 Sample.bin`
 
-Note
+**Note**
 
-The --base-address option is used for setting the address where to flash a binary. Defaults to start of flash.
+**The --base-address option is used for setting the address where to flash a binary. Defaults to start of flash.**
 
 ## Debugging
 
