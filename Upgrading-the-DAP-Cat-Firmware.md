@@ -4,11 +4,11 @@
  [releases](https://github.com/ElectronicCats/DAP-Cat-Programmer/releases)
 2. Download CH55x Programming tool for Bootloader Ver2.3.1 and 2.4.0
 
-**Windows**
+    **Windows**
 
 - [WCHISPTool](http://www.wch.cn/download/WCHISPTool_Setup_exe.html)
 
-**Mac or Linux**
+    **Mac or Linux**
 
 - [ch55x-isptool](https://github.com/ElectronicCats/ch55x-isptool)
 
@@ -31,16 +31,20 @@
 - Open the "boards manager" that is in tools --> Board --> board manager.
 - Now write "ch55xduino" (without quotes) in the search bar.
 - Click in install, jus wait to finish to install and only close the window. 
-
-![](https://github.com/ElectronicCats/MeowMeow/wiki/assets/Paso1_IDE.png)
-
 - In tools --> Boards, scroll to down in the board´s list you can see the ch55duino boards.
 
-![](https://github.com/ElectronicCats/MeowMeow/wiki/assets/Paso2_IDE.png)
+![](https://github.com/ElectronicCats/DAP-Cat-Programmer/blob/master/Docs/Board_manager.png)
 
 2. Replace board.txt
 
 In the folder ".Arduino15" replace board.txt file with [our board.txt file](https://github.com/ElectronicCats/ch55xduino/blob/ch55xduino/ch55xduino/ch55x/boards.txt)
+3. Restart Arduino IDE
+4. Our device works at 3.3v 16 Mhz requires this special configuration, configure your arduino IDE as follows, 
+
+![](https://github.com/ElectronicCats/DAP-Cat-Programmer/blob/master/Docs/Settings_IDE.png)
+
+5. Open sketch for example [CMSIS_DAP](https://github.com/ElectronicCats/DAP-Cat-Programmer/tree/master/firmware/CMSIS_DAP) and upload
+
 
 
 
