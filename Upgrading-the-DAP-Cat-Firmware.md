@@ -35,15 +35,11 @@
 
 ![](https://github.com/ElectronicCats/DAP-Cat-Programmer/blob/master/Docs/Board_manager.png)
 
-2. Replace board.txt
-
-In the folder ".Arduino15" replace board.txt file with [our board.txt file](https://github.com/ElectronicCats/ch55xduino/blob/ch55xduino/ch55xduino/ch55x/boards.txt)
-3. Restart Arduino IDE
-4. Our device works at 3.3v 16 Mhz requires this special configuration, configure your arduino IDE as follows, 
+2. Our device works at 3.3v 16 Mhz requires this special configuration, configure your arduino IDE as follows, 
 
 ![](https://github.com/ElectronicCats/DAP-Cat-Programmer/blob/master/Docs/Settings_IDE.png)
 
-5. Open sketch for example [CMSIS_DAP](https://github.com/ElectronicCats/DAP-Cat-Programmer/tree/master/firmware/CMSIS_DAP) and upload
+3. Open sketch for example [CMSIS_DAP](https://github.com/ElectronicCats/DAP-Cat-Programmer/tree/master/firmware/CMSIS_DAP) and upload
 
 
 
