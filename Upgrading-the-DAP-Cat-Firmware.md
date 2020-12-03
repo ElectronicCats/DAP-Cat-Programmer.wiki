@@ -12,6 +12,10 @@
 
 - [ch55x-isptool](https://github.com/ElectronicCats/ch55x-isptool)
 
+- WebUSB Upload
+
+Alternatively, on Chromium-based browsers with WebUSB support, you can use this [online tool](https://stephenkingston.github.io/CH55x-WebProgrammer/) to flash your HEX files.
+
 3. Enter in mode boot, press button "BOOT" then press button "RESET", release button RESET then BOOT, your PC should detect a USB device.
 
 4. Program the device.
