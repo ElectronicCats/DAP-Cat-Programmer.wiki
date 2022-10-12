@@ -31,7 +31,7 @@
 - Press the "OK" button.
 - Open the "boards manager" that is in tools --> Board --> board manager.
 - Now write "ch55xduino" (without quotes) in the search bar.
-- Click in install, jus wait to finish to install and only close the window. 
+- Click install, wait to finish to install and only close the window. 
 - In tools --> Boards, scroll to down in the board´s list you can see the ch55duino boards.
 
 ![](https://github.com/ElectronicCats/DAP-Cat-Programmer/blob/master/Docs/Board_manager.png)
