@@ -12,8 +12,6 @@ An Open-Source CMSIS-DAP Debug Probe based on DAPLink. DAP Cat Programmer is a l
   <img src="https://github.com/ElectronicCats/DAP-Cat-Programmer/assets/122187221/c4764d7a-882c-4c44-ab1e-aa4bf806d4e3" height="500" />
  </p1>
 
-                                     Find yours in our official store!
-
 <a href="https://electroniccats.com/store/dapcat/">
   <p align="center">
   <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104" />
