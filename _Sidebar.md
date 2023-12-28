@@ -4,7 +4,7 @@
 </p>
 
 * [**Home**](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki)
-* [**How OpenOCD and SWD work?**](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/2.-How-OpenCD-and-SWD-works%3F)
+* [**How OpenOCD and SWD work?**](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/2.-How-OpenCD-and-SWD-works)
   * [What is OpenOCD?](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/2.-How-OpenCD-and-SWD-work%3F#what-is-openocd)
   * [Serial Wire Debug (SWD)](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/2.-How-OpenCD-and-SWD-work%3F#serial-wire-debug-swd-protocol)
 * [**DAP Cat Programmer**](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/3.-DAP-Cat-Programmer)
