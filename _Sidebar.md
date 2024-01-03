@@ -15,8 +15,6 @@
 * [**Understanding DAP Cat Programmer**](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/4.-Understanding-DAP-Cat-programmer)
    * [Bootloader mode](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/4.-Understanding-DAP-Cat-programmer#bootloader-mode)
 * [**First steps with DAP Cat Programmer**](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/5.-First-Steps-with-DAP-Cat-Programmer)
-   * [Driver for Windows](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/5.-First-Steps-with-DAP-Cat-Programmer#driver-for-windows)
-   * [Building OpenOCD with MSYS2](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/5.-First-Steps-with-DAP-Cat-Programmer#building-openocd-with-msys2)
    * [Upgrading the DAP Cat firmware](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/5.-First-Steps-with-DAP-Cat-Programmer#upgrading-the-dap-cat-firmware)
    * [Use as USB Serial Converter](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/5.-First-Steps-with-DAP-Cat-Programmer#use-as-usb-serial-converter)
 * [**Examples**](https://github.com/ElectronicCats/DAP-Cat-Programmer/wiki/6.-Examples)
